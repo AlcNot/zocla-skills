@@ -1,0 +1,11 @@
+# Kit skill ZOCLA: una riga per pacchetto, nel formato degli argomenti di `npx skills add`
+anthropics/skills -s frontend-design
+anthropics/skills -s skill-creator
+pbakaus/impeccable -s '*'
+Leonxlnx/taste-skill -s design-taste-frontend
+emilkowalski/skills -s '*'
+vercel-labs/agent-skills -s web-design-guidelines
+nextLevelBuilder/ui-ux-pro-max-skill -s '*'
+coreyhaines31/marketingskills -s '*'
+blader/humanizer -s '*'
+n8n-io/skills -s '*'
